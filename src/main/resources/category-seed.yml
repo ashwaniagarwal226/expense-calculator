@@ -80,6 +80,7 @@ expense:
       - { keyword: "LIC", category: INVESTMENT }
       - { keyword: "UPI-NA-NA", category: UPI_LITE }
       - { keyword: "UPI-LITE", category: UPI_LITE }
+      - { keyword: "UPI_LITE", category: UPI_LITE }
       - { keyword: "OASIS", category: OASIS_BREEZE }
       # --- common Indian merchants for the new categories ---
       - { keyword: "SALARY", category: SALARY }
